@@ -1,0 +1,14 @@
+.log
+.DS_Store
+node_modules/
+dist/
+coverage/
+.env
+.idea/
+.vscode/
+*.iml
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
